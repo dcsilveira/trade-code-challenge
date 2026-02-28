@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TradeChallenge.API/TradeChallenge.API.csproj" />
+    <Project Path="src/TradeChallenge.Application/TradeChallenge.Application.csproj" />
+    <Project Path="src/TradeChallenge.Domain/TradeChallenge.Domain.csproj" />
+    <Project Path="src/TradeChallenge.Infrastructure/TradeChallenge.Infrastructure.csproj" />
+    <Project Path="src/TradeChallenge.Worker/TradeChallenge.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TradeChallenge.Tests/TradeChallenge.Tests.csproj" />
+  </Folder>
+</Solution>
